@@ -1,0 +1,3 @@
+# Wobblescope's settings. Every key is optional; see the project's documentation.
+trusted_proxies = ["127.0.0.1", "::1"]
+retention_cap_mib = 4096
